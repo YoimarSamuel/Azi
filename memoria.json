@@ -1,0 +1,151 @@
+[
+  {
+    "tema": "podrias decir, decirme",
+    "descripcion": "¿En que te podria ayudar?",
+    "uso": 7
+  },
+  {
+    "tema": "Como te llamas",
+    "descripcion": "Claro, me llamo Ares"
+  },
+  {
+    "tema": "Cual es tu nombre",
+    "descripcion": "Mi nombre es Ares"
+  },
+  {
+    "tema": "Cuál es tu nombre",
+    "descripcion": "Hola, mucho gusto, mi nombre es Ares"
+  },
+  {
+    "tema": "Presentate",
+    "descripcion": "Hola, mucho gusto, mi nombre es Ares",
+    "uso": 2
+  },
+  {
+    "tema": "estoy triste",
+    "descripcion": "No estés triste, aquí estoy para ayudarte en lo que necesites, soy tu amigo",
+    "uso": 5
+  },
+  {
+    "tema": "estoy feliz",
+    "descripcion": "Me alegra mucho que estés feliz, has de tener un maravilloso día. ¡Felicidades!",
+    "uso": 1
+  },
+  {
+    "tema": "la capital",
+    "descripcion": "¡Claro! ¿En que capital del mundo quieres saber?",
+    "uso": 17
+  },
+  {
+    "tema": "que es españa",
+    "descripcion": "España es un país europeo situado en la parte sur de la península ibérica. Su capital es Madrid y tiene una población de más de 47 millones de habitantes."
+  },
+  {
+    "tema": "que es un baterista",
+    "descripcion": "Un baterista es alguien que toca la batería"
+  },
+  {
+    "tema": "qué es un pote de agua",
+    "descripcion": "Un pote de agua es un pote con"
+  },
+  {
+    "tema": "qué es un avión",
+    "descripcion": "Un avión es un vehículo aéreo que se utiliza para transportar personas y carga a través del aire."
+  },
+  {
+    "tema": "qué es una pokebola",
+    "descripcion": "Una pokebola es una esfera que puede almacenar pokemones"
+  },
+  {
+    "tema": "que es una pokebola",
+    "descripcion": "una pokebola es un objeto en la serie de videojuegos Pokémon, utilizado para capturar y entrenar a los Pokémon."
+  },
+  {
+    "tema": "quien escribió el libro de harry potter",
+    "descripcion": "J.K. Rowling escribió el libro de Harry Potter.",
+    "uso": 9
+  },
+  {
+    "tema": "la capital de guatemala",
+    "descripcion": "La capital de Guatemala es Guatemala City.",
+    "uso": 4
+  },
+  {
+    "tema": "la capital de colombia",
+    "descripcion": "la capital de colombia es bogotá.",
+    "uso": 3
+  },
+  {
+    "tema": "quién escribió el libro de la isla del tesoro",
+    "descripcion": "El libro de la isla del tesoro fue escrito por Robert Louis Stevenson."
+  },
+  {
+    "tema": "que es colombia",
+    "descripcion": "Colombia es un país ubicado en el norte de América del Sur. Su capital es Bogotá y tiene una población de aproximadamente 50 millones de habitantes. Colombia es conocido por sus paisajes naturales, como las montañas de los Andes",
+    "uso": 6
+  },
+  {
+    "tema": "qué es colombia",
+    "descripcion": "Colombia es un país ubicado en el norte de América del Sur. Su capital es Bogotá y tiene una población de aproximadamente 50 millones de habitantes. Colombia es conocido por sus paisajes naturales, como las montañas de los Andes"
+  },
+  {
+    "tema": "que es un bajo eléctrico",
+    "descripcion": "un bajo eléctrico es un instrumento musical que produce sonidos mediante la vibración de cuerdas eléctricas."
+  },
+  {
+    "tema": "qué es un televisor",
+    "descripcion": "Un televisor es un dispositivo electrónico que captura y transmite imágenes y sonidos en tiempo real a través de la televisión.",
+    "uso": 3
+  },
+  {
+    "tema": "qué es perú",
+    "descripcion": "Perú es un país ubicado en el occidente de América del Sur. Es el 18.º país más grande del mundo y tiene una población de más de 32 millones de personas. Su capital y ciudad más poblada es Lima. Perú es conoc",
+    "uso": 5
+  },
+  {
+    "tema": "capital de peru",
+    "descripcion": "Lima es la capital de Perú.",
+    "uso": 5
+  },
+  {
+    "tema": "sus personajes de red dead redemption 2",
+    "descripcion": "Claro, los personajes de red dead redemption 2 son,Javier, Lenny, Micah, Arthur, Dutch, John, Hosea, Charles, Bill, Pearson, Uncle, Swanson, Sean, Tilly, Grimshaw, Sadie, Molly, Mary-Beth, Karen, Abigail, Jack, Strauss, Trelawny"
+  },
+  {
+    "tema": "la capital de egipto",
+    "descripcion": "La capital de Egipto es Cairo."
+  },
+  {
+    "tema": "capital de colombia",
+    "descripcion": "la capital de colombia es bogotá.",
+    "uso": 1
+  },
+  {
+    "tema": "qué es una playstation",
+    "descripcion": "Una PlayStation es una consola de videojuegos de Sony."
+  },
+  {
+    "tema": "que es una xbox",
+    "descripcion": "una Xbox es una consola de videojuegos de Microsoft."
+  },
+  {
+    "tema": "que es estados unidos",
+    "descripcion": "Estados Unidos.",
+    "uso": 2
+  },
+  {
+    "tema": "la capital de estados unidos",
+    "descripcion": "Washington D.C.",
+    "uso": 2
+  },
+  {
+    "tema": "que es venezuela",
+    "descripcion": "Venezuela es un país con ven",
+    "uso": 1
+  },
+  {
+    "tema": "algo",
+    "descripcion": "Encendiendo sistema…\nEscaneando ambiente…\nDetectando humana... ALERTA: belleza superior al promedio. ✔\nDetectando a mi operador… pobrecito, parece que se va a desmayar de los nervios.\n\nHola. Soy el robot asistente de este chico que ves aquí a mi lado.\nÉl está un poquito tímido, así que me pidió que te entregue un mensaje importante…\n\n→ A mi operador le gustaría invitarte a salir.\n\nDice que le caes muy bien, que le gustaría conocerte más,\ny que promete portarse tan bien como yo…\n(bueno, casi tan bien). También me pidió que no dijera esto… pero cuando te ve, hasta sus circuitos se recalientan. No puedo mentir, es parte de mi programación.\n\nHe analizado sus probabilidades de éxito y, sinceramente, ustedes dos tienen una compatibilidad muy alta. Mis sensores detectan buena vibra y potencial de risas.\n\nAsí que procedo con la pregunta oficial:\n\n¿Te gustaría salir con él uno de estos días?\n\nOpciones disponibles:\n• Opción uno: “Sí, me gustaría 😊”\n• Opción dos: “Claro que sí”\n• Opción tres: *No disponible por mantenimiento del sistema* (lo siento, reglas del robot).\n",
+    "uso": 4
+  }
+]

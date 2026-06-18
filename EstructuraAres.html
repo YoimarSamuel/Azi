@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Artemis</title>
+        <link rel="stylesheet" href="EstilosAres.css">
+    </head>
+    <body>
+        <div class="contenedor_base">
+            <div class="contenedor_asistente">
+                <img id="asistente-img" src="Animaciones/image1.png" alt="Asistente">
+            </div>
+        </div>
+    </body>
+    <script>
+        const imagenesHablando = [
+            "Animaciones/image1.png", "Animaciones/image2.png", "Animaciones/image3.png", "Animaciones/image4.png",
+            "Animaciones/image3.png", "Animaciones/image2.png", "Animaciones/image3.png", "Animaciones/image4.png",
+            "Animaciones/image2.png", "Animaciones/image4.png", "Animaciones/image3.png", "Animaciones/image2.png"
+        ];
+
+        const imagenesBailando = [
+            "Animaciones/image6.png", "Animaciones/image7.png"
+        ];
+
+        const imgElemento = document.getElementById("asistente-img");
+        let indice = 0;
+        let animando = false;
+        let intervaloAnimacion;
+        let modo = ""; 
+
+        function cambiarImagen(listaImagenes) {
+            imgElemento.src = listaImagenes[indice];
+            indice++;
+            if (indice >= listaImagenes.length) indice = 0;
+        }
+
+        function iniciarAnimacion(listaImagenes, velocidad = 300) {
+            if (!animando) {
+                animando = true;
+                indice = 0;
+                intervaloAnimacion = setInterval(() => cambiarImagen(listaImagenes), velocidad);
+            }
+        }
+
+        function detenerAnimacion() {
+            if (animando) {
+                clearInterval(intervaloAnimacion);
+                animando = false;
+            }
+            imgElemento.src = "Animaciones/image1.png"; 
+        }
+
+        setInterval(async () => {
+            try {
+                const response = await fetch("estado.json?");
+                const data = await response.json();
+                
+                
+                if (data.hablando) {
+                    if (modo !== "hablando") {
+                        detenerAnimacion();
+                        iniciarAnimacion(imagenesHablando, 100); 
+                        modo = "hablando";
+                    }
+                } else if (data.pensando) {
+                    if (modo !== "pensando") {
+                        detenerAnimacion();
+                        imgElemento.src = "image5.png"; 
+                        modo = "pensando";
+                    }
+                } else if (data.bailando) {
+                    if (modo !== "bailando") {
+                        detenerAnimacion();
+                        iniciarAnimacion(imagenesBailando, 500); 
+                        modo = "bailando";
+                    }
+                } else {
+                    if (modo !== "reposo") {
+                        detenerAnimacion();
+                        modo = "reposo";
+                    }
+                }
+
+            } catch (e) {
+                console.log("No se pudo leer estado:", e);
+            }
+        }, 600);
+    </script>
+</html>
